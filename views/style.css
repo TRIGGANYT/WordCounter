@@ -1,0 +1,77 @@
+:root {
+    --primary-color: rgba(164, 176, 38, 0.954);
+    --secondary-color: rgb(114, 133, 146);
+    --primary-bg-color: rgb(161, 161, 161);
+    --primary-border-color: rgb(0, 0, 0);
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--primary-color);
+    background-color: var(--secondary-color);
+}
+
+h1 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.counterContainer {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+table {
+    margin: 20px;
+    width: 90%;
+    align-self: center;
+}
+
+table, th, td{
+    border-collapse: collapse;
+    border: 1px solid var(--primary-color);
+    padding: 10px;
+    text-align: left;
+}
+
+button.startRecordingButton {
+    border: 2px solid var(--primary-border-color);
+    background-color: var(--primary-bg-color);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button.startRecordingButton.recording {
+    background-color: var(--secondary-color);
+}
+
+button.startRecordingButton i {
+    background-color: transparent;
+    color: var(--primary-color);
+}
+
+button.startRecordingButton.recording i {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+button#sortButton {
+    border: 1px solid var(--primary-border-color);
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+button#sortButton,
+button#sortButton i {
+    background-color: var(--primary-bg-color);
+}
